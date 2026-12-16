@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="panel form-panel">
+    <h1>{{ heading }}</h1>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">{% if heading == 'Submit project' %}Submit project{% elif heading == 'Student registration' %}Register{% else %}Login{% endif %}</button>
+    </form>
+    {% if heading == 'Student login' %}<p>New student? <a href="{% url 'register' %}">Register</a></p>{% endif %}
+</section>
+{% endblock %}

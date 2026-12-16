@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="intro">
+    <h1>Python Project Hub</h1>
+    <p>Submit your project presentation and GitHub repository for teacher review.</p>
+</section>
+<div class="panels">
+    <section class="panel"><h2>Student</h2><p>Upload your project and track its review status.</p>
+    <a class="button" href="{% url 'student_login' %}">Student login</a>
+    <a class="button secondary" href="{% url 'register' %}">Register</a></section>
+    <section class="panel"><h2>Teacher</h2><p>View student submissions, download presentations and review code.</p>
+    <a class="button" href="{% url 'teacher_login' %}">Teacher login</a></section>
+</div>
+{% endblock %}

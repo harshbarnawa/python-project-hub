@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="heading"><div><h1>Student dashboard</h1><p>{{ user.first_name }} · Roll no. {{ user.username }}</p></div><a class="button" href="{% url 'submit_project' %}">+ Submit project</a></div>
+<section class="panel"><h2>My projects</h2><div class="table-wrap"><table>
+    <thead><tr><th>Project</th><th>GitHub</th><th>PPT</th><th>Submitted</th><th>Status</th></tr></thead>
+    <tbody>{% for project in projects %}<tr>
+        <td>{{ project.title }}</td><td><a href="{{ project.github_url }}" target="_blank" rel="noopener noreferrer">View repo</a></td>
+        <td><a href="{% url 'download_ppt' project.pk %}">Download</a></td><td>{{ project.submitted_at|date:'d M Y' }}</td>
+        <td><span class="status {{ project.status }}">{{ project.get_status_display }}</span></td>
+    </tr>{% empty %}<tr><td colspan="5">No projects submitted yet.</td></tr>{% endfor %}</tbody>
+</table></div></section>
+{% endblock %}

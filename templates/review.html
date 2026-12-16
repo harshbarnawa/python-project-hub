@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="panel form-panel">
+    <h1>Review project</h1>
+    <p><strong>Student:</strong> {{ project.student.first_name }} ({{ project.student.username }})</p>
+    <p><strong>Project:</strong> {{ project.title }}</p>
+    <p><a href="{{ project.github_url }}" target="_blank" rel="noopener noreferrer">Open GitHub codebase</a> · <a href="{% url 'download_ppt' project.pk %}">Download PPT</a></p>
+    <form method="post">{% csrf_token %}{{ form.as_p }}<button type="submit">Save status</button></form>
+    <p><a href="{% url 'teacher_dashboard' %}">Back to dashboard</a></p>
+</section>
+{% endblock %}

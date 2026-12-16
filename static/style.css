@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f6f8; color: #202632; font: 15px/1.55 Arial, sans-serif; }
+header { background: #fff; border-bottom: 1px solid #dce1e8; }
+nav { max-width: 1100px; margin: auto; padding: 14px 20px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+nav .brand { font-weight: bold; font-size: 20px; margin-right: auto; color: #202632; }
+a { color: #2459b3; text-decoration: none; } a:hover { text-decoration: underline; }
+main { max-width: 1100px; margin: 38px auto; padding: 0 20px; min-height: 65vh; }
+h1 { margin: 0 0 8px; font-size: 30px; } h2 { margin: 0 0 12px; font-size: 20px; }
+p { margin: 10px 0 16px; } .intro { margin-bottom: 24px; }
+.panels { display: grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 16px; }
+.panel { background: #fff; border: 1px solid #dce1e8; border-radius: 8px; padding: 22px; margin-bottom: 16px; }
+.form-panel { max-width: 520px; margin: 0 auto; }
+button,.button { display: inline-block; background: #2459b3; color: #fff; padding: 9px 15px; border: 1px solid #2459b3; border-radius: 5px; font: inherit; cursor: pointer; text-decoration: none; }
+button:hover,.button:hover { opacity: .85; text-decoration: none; }
+.secondary { background: #fff; color: #2459b3; }
+label { display: block; font-weight: bold; margin-bottom: 5px; }
+input,select { width: 100%; padding: 9px; border: 1px solid #bcc6d3; border-radius: 4px; font: inherit; }
+.helptext { display: block; color: #626b78; font-size: 12px; } .errorlist { color: #a22222; padding-left: 20px; }
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+.table-wrap { overflow-x: auto; } table { width: 100%; border-collapse: collapse; text-align: left; }
+th,td { padding: 12px 10px; border-bottom: 1px solid #e2e7ee; vertical-align: top; } th { background: #f5f6f8; }
+.status { display: inline-block; padding: 3px 8px; border-radius: 4px; font-size: 13px; white-space: nowrap; }
+.unchecked { background: #edf0f4; color: #394354; } .checked { background: #e1f2e6; color: #196336; } .incomplete { background: #fff0d5; color: #855100; }
+.notice { padding: 10px; border: 1px solid #a7d8b8; background: #e7f5eb; border-radius: 5px; }
+footer { text-align: center; padding: 20px; color: #626b78; font-size: 13px; }
